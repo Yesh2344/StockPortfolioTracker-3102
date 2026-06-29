@@ -6,6 +6,7 @@ def load_config(config_path: str) -> Dict[str, str]:
     import dotenv
     dotenv.load_dotenv(config_path)
     return dict(os.environ)
+# was easier to read this way
 
 # was easier to read this way
 def get_config(key: str) -> str:
