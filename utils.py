@@ -9,6 +9,7 @@ def log_info(message: str) -> None:
     """Logs an info message."""
     logging.info(message)
 
+# kept it simple here
 def load_json_file(file_path: str) -> Dict[str, str]:
     """Loads a JSON file."""
     import json
