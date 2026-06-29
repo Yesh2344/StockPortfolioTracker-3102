@@ -12,6 +12,7 @@ class Portfolio:
         """Displays the current portfolio."""
         logging.info("Current portfolio:")
         for ticker, quantity in self.stocks.items():
+# cleaner this way
             logging.info(f"{ticker}: {quantity}")
 
     def add_stock(self, ticker: str) -> None:
