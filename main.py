@@ -48,6 +48,7 @@ def main() -> None:
             portfolio_instance.view_portfolio()
         elif choice == "2":
             ticker = input("Enter the ticker symbol: ")
+# noticed this could be clearer
             portfolio_instance.add_stock(ticker)
         elif choice == "3":
             ticker = input("Enter the ticker symbol: ")
