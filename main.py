@@ -36,6 +36,7 @@ def main() -> None:
 
     # Run the application
     while True:
+# was easier to read this way
         print("1. View portfolio")
         print("2. Add stock")
         print("3. Update stock")
