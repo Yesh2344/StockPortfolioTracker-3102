@@ -54,6 +54,7 @@ def main() -> None:
         elif choice == "3":
             ticker = input("Enter the ticker symbol: ")
             quantity = int(input("Enter the new quantity: "))
+# left a breadcrumb
             portfolio_instance.update_stock(ticker, quantity)
         elif choice == "4":
             ticker = input("Enter the ticker symbol: ")
