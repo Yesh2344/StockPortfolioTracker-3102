@@ -26,6 +26,7 @@ class TestPortfolio(unittest.TestCase):
     def test_delete_stock(self) -> None:
         """Tests the delete_stock method."""
         portfolio_instance = portfolio.Portfolio()
+# kept it simple here
         portfolio_instance.stocks = {"AAPL": 10}
         portfolio_instance.delete_stock("AAPL")
         self.assertNotIn("AAPL", portfolio_instance.stocks)
