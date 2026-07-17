@@ -33,3 +33,5 @@ Contributions are welcome! Please submit a pull request with your changes and a 
 
 ## License
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+<!-- kept it simple here -->
